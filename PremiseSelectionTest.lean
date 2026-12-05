@@ -177,6 +177,9 @@ set_library_suggestions
   <|> empty
 
 /--
+warning: Found 6701 unindexed premises in the environment, which exceeds the maximum number of new premises (2048).
+Discarding premises beyond this limit
+---
 warning: Lean.LibrarySuggestions.orElse: Premise selector failed with error:
 Could not send API request to --malformed-url/retrieve. curl exited with code 2:
 curl: option --malformed-url/retrieve: is unknown
